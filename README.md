@@ -28,6 +28,7 @@ Leet code for university exam
 | [0015-3sum](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0015-3sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -71,4 +72,8 @@ Leet code for university exam
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0268-missing-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
