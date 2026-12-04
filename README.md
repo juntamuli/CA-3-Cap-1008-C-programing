@@ -24,6 +24,7 @@ Leet code for university exam
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0217-contains-duplicate](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0217-contains-duplicate) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1512-number-of-good-pairs) |
@@ -31,11 +32,13 @@ Leet code for university exam
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0217-contains-duplicate) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0217-contains-duplicate) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
