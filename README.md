@@ -8,6 +8,7 @@ Leet code for university exam
 | ------- |
 | [0412-fizz-buzz](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0412-fizz-buzz) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1512-number-of-good-pairs](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/2469-convert-the-temperature) |
 ## String
@@ -24,11 +25,13 @@ Leet code for university exam
 | ------- |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1512-number-of-good-pairs](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1512-number-of-good-pairs) |
 | [1929-concatenation-of-array](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1512-number-of-good-pairs](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -37,4 +40,5 @@ Leet code for university exam
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1512-number-of-good-pairs](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
