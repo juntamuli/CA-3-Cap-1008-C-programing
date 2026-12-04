@@ -23,6 +23,7 @@ Leet code for university exam
 ## Array
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1512-number-of-good-pairs) |
@@ -41,4 +42,8 @@ Leet code for university exam
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/1512-number-of-good-pairs) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
