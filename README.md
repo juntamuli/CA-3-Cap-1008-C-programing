@@ -14,6 +14,7 @@ Leet code for university exam
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0125-valid-palindrome) |
 | [0412-fizz-buzz](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
@@ -53,5 +54,6 @@ Leet code for university exam
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/juntamuli/CA-3-Cap-1008-C-programing/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
